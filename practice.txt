@@ -1,0 +1,4 @@
+Hi eveyone
+w are learning File I/0
+using Python.
+I like programming i Python.
